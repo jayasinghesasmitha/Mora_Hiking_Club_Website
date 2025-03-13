@@ -62,8 +62,8 @@
     font-weight: 500;
     padding: 8px 15px;
     border-radius: 20px;
-    background-color: #045d42 !important; /* Correct green */
-    color: white !important; /* White text */
+    background-color: #045d42; /* Correct green */
+    color: white; /* White text */
     border: none;
     transition: background-color 0.3s, color 0.3s;
     display: inline-block;
@@ -72,5 +72,23 @@
 /* Hover effect: Slightly darker green */
 .auth-links .login:hover,
 .auth-links .signup:hover {
-    background-color: #42AC32 !important; /* Darker green */
+    background-color: #42AC32; /* Darker green */
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        padding: 10px 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .auth-links {
+        flex-direction: column;
+        gap: 10px;
+    }
 }

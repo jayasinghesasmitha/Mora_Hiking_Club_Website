@@ -1,81 +1,100 @@
 /* Basic Reset */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-  }
-  
-  /* Sticky Header */
-  .header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    background-color: #e8e5d9;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 50px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    z-index: 1000;
-  }
-  
-  /* Logo */
-  .logo {
-    font-size: 20px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    height: 60px;
-  }
-  
-  /* Navigation */
-  .nav-links {
-    display: flex;
-    gap: 20px;
-  }
-  
-  .nav-links a {
-    text-decoration: none;
-    color: black;
-    font-weight: 500;
-    transition: color 0.3s;
-  }
-  
-  .nav-links a.active {
-    color: #045d42;
-  }
-  
-  .nav-links a:hover {
-    color: #045d42;
-  }
-  
-  /* Profile Section */
-  .profile {
-    display: flex;
-    align-items: center;
-    padding: 10px;
-    border: 1px solid black;
-    border-radius: 50px;
-  }
-  
-  .avatar {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    background-color: gray;
-    margin-right: 10px;
-  }
-  
-  .user-info {
-    display: flex;
-    flex-direction: column;
-  }
-  
-  .name {
-    font-weight: bold;
-  }
-  
-  .email {
-    font-size: 12px;
-  }
-  
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Sticky Header */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #e8e5d9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  height: 60px;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.logo:hover {
+  color: #045d42;
+}
+
+/* Navigation */
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a.active {
+  color: #045d42;
+}
+
+.nav-links a:hover {
+  color: #045d42;
+}
+
+/* Profile Section */
+.profile {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 50px;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.profile:hover {
+  background-color: #f1f1f1;
+  border-color: #045d42;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: gray;
+  margin-right: 10px;
+  transition: background-color 0.3s;
+}
+
+.avatar:hover {
+  background-color: #045d42;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  color: #333;
+}
+
+.name {
+  font-weight: bold;
+  color: #333;
+}
+
+.email {
+  font-size: 12px;
+  color: #777;
+}

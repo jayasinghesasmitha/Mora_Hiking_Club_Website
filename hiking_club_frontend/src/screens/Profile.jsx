@@ -59,7 +59,7 @@ const Profile = () => {
             {profileImage ? (
               <img src={profileImage} alt="Profile" className="profile-img" />
             ) : (
-              <p className="placeholder-text">Upload Image</p>
+              <p className="placeholder-text"></p>
             )}
           </div>
 

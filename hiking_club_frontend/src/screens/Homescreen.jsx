@@ -13,13 +13,14 @@ const Homescreen = () => {
           entry.target.classList.add("visible");
         }
       });
-    });
+    }, { threshold: 0.2 }); // Adjust threshold if needed
 
     const sections = document.querySelectorAll(".animate-on-scroll");
     sections.forEach((section) => observer.observe(section));
 
     return () => observer.disconnect();
   }, []);
+
 
   return (
     <div className="Homescreen">
@@ -34,18 +35,8 @@ const Homescreen = () => {
         <button onClick={() => navigate('/register')} className="cta-button animate-on-scroll">
           Join Us Now
         </button>
-        <div className="hike-cards animate-on-scroll">
-          <div className="card card-1">
-            <p>Explore the latest trails added to our collection.</p>
-          </div>
-          <div className="card card-2">
-            <p>Check out our most popular hiking destinations.</p>
-          </div>
-          <div className="card card-3">
-            <p>Join our upcoming hiking events and meet fellow hikers.</p>
-          </div>
-        </div>
       </header>
+
 
       {/* Content Section */}
       <section className="content animate-on-scroll">

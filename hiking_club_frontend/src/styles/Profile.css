@@ -1,20 +1,33 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 /* Profile Container */
 .profile-container {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 40px;
-  font-family: Arial, sans-serif;
-  background-color: #faf7f2;
+  padding: 50px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f9f9f9, #eef2f3);
+  min-height: 100vh;
 }
 
 /* Title */
 .profile-title {
-  font-size: 40px;
-  font-weight: bold;
-  color: #00332a;
-  margin-bottom: 20px;
+  margin-top: 40px; /* Increase margin-top to create space */
+  font-size: 45px;
+  font-weight: 700;
+  color: #2e4057;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  border-bottom: 3px solid #56c1a5;
+  padding-bottom: 10px;
 }
 
 /* Profile Content */
@@ -22,8 +35,11 @@
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  width: 80%;
-  gap: 50px;
+  width: 90%;
+  gap: 60px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+
 }
 
 /* Left Section */
@@ -32,19 +48,23 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
+  width: 260px;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
 }
 
-/* Profile Picture */
 .profile-picture {
-  width: 250px;
-  height: 250px;
+  width: 180px;
+  height: 180px;
   border-radius: 50%;
   overflow: hidden;
-  background-color: #e0e0e0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  background-color: #f1f1f1;
+  margin-bottom: 15px;
   position: relative;
+  border: 3px solid #56c1a5;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
 }
 
 .profile-img {
@@ -55,21 +75,22 @@
 
 .placeholder-text {
   font-size: 16px;
-  color: #555;
+  color: #666;
 }
 
 /* User Details */
 .user-details {
   margin-top: 15px;
   font-size: 18px;
-  line-height: 1.5;
+  line-height: 1.6;
   color: #333;
-  background: #ffffff;
-  padding: 15px;
-  border-radius: 10px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
   width: 100%;
   max-width: 280px;
-  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  border-left: 5px solid #56c1a5;
 }
 
 /* Hidden File Input */
@@ -80,21 +101,22 @@
 /* Edit Button */
 .edit-button {
   display: inline-block;
-  margin-top: 10px;
-  padding: 8px 20px;
+  margin-top: 15px;
+  padding: 12px 25px;
   font-size: 16px;
-  background-color: #004d40;
+  background-color: #56c1a5;
   color: white;
-  border-radius: 5px;
+  border-radius: 30px;
   cursor: pointer;
   text-align: center;
-  width: 120px;
-  transition: background 0.3s ease;
+  transition: all 0.3s ease;
   border: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
 }
 
 .edit-button:hover {
-  background-color: #00695c;
+  background-color: #38a3a5;
+  transform: translateY(-5px);
 }
 
 /* Right Section */
@@ -103,48 +125,55 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-}
-
-.profile-right h4 {
-  font-size: 30px;
-  font-weight: bold;
-  margin-bottom: 10px;
+  width: 60%;
+  max-width: 750px;
 }
 
 /* Editable Input */
 .editable-input {
   width: 100%;
-  height: 60px;
-  padding: 8px;
+  height: 50px;
+  padding: 10px;
   font-size: 16px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-  resize: none;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+.editable-input:focus {
+  border: 1px solid #56c1a5;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(86, 193, 165, 0.3);
 }
 
 /* User Log Section */
 .user-log {
-  background: #fff;
-  padding: 10px;
-  border-radius: 5px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
   width: 100%;
   max-width: 800px;
-  min-height: 60px;
-  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  min-height: 80px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
   font-size: 16px;
+  margin-top: 30px;
+  border-left: 5px solid #56c1a5;
 }
 
+/* Divider */
 .divider {
   width: 100%;
   height: 2px;
   background-color: #ccc;
-  margin-top: 10px;
+  margin-top: 20px;
 }
 
 /* Modal Styling */
 .modal {
   position: fixed;
-  top: 20px;
+  top: 0;
   left: 0;
   width: 100%;
   height: 100%;
@@ -155,68 +184,89 @@
 }
 
 .modal-content {
-  background: white;
-  padding: 20px;
-  border-radius: 8px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
   width: 400px;
-  max-height: 80vh;  /* Limits height to 80% of the viewport */
-  overflow-y: auto;  /* Enables scrolling if content overflows */
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.4s ease;
 }
 
 .modal h3 {
   text-align: center;
-  margin-bottom: 15px;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
 }
 
 /* Scrollable Content */
 .modal-body {
-  max-height: 60vh; /* Limits the height of the scrollable area */
-  overflow-y: auto; /* Adds a scrollbar if the content is too long */
-  padding-right: 10px; /* Prevents cutting off content near scrollbar */
+  max-height: 60vh;
+  overflow-y: auto;
+  padding-right: 10px;
 }
 
-/* Style for scrollbar (optional) */
+/* Scrollbar Styling */
 .modal-body::-webkit-scrollbar {
-  width: 6px;
+  width: 8px;
 }
 
 .modal-body::-webkit-scrollbar-thumb {
-  background: #888;
-  border-radius: 5px;
+  background: #56c1a5;
+  border-radius: 10px;
 }
 
 .modal-body::-webkit-scrollbar-thumb:hover {
-  background: #555;
+  background: #38a3a5;
 }
 
+/* Modal Input Styles */
 .modal-body label {
   display: block;
-  font-weight: bold;
-  margin-top: 10px;
+  font-weight: 600;
+  margin-top: 15px;
+  font-size: 18px;
+  color: #333;
 }
 
 .modal-body input {
   width: 100%;
-  padding: 8px;
-  margin-top: 5px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
+  padding: 12px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 16px;
+  background-color: #f9f9f9;
 }
 
+/* Save Button */
 .save-button {
   display: block;
   width: 100%;
-  background-color: #004d40;
+  background-color: #56c1a5;
   color: white;
-  padding: 10px;
+  padding: 12px;
   font-size: 16px;
-  margin-top: 15px;
+  margin-top: 20px;
   border: none;
-  border-radius: 5px;
+  border-radius: 30px;
   cursor: pointer;
+  transition: all 0.3s ease;
 }
 
 .save-button:hover {
-  background-color: #00695c;
+  background-color: #38a3a5;
+  transform: translateY(-5px);
+}
+
+/* Fade-In Animation */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }
