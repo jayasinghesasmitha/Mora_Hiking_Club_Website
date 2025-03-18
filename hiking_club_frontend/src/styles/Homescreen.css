@@ -5,320 +5,116 @@ body {
   background-color: #e8e5d9;
 }
 
-/* Navbar */
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 15px 30px;
-  background-color: white;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-}
-
-.navbar .logo {
-  font-size: 20px;
-  font-weight: bold;
-}
-
-.nav-links {
-  list-style: none;
-  display: flex;
-  gap: 20px;
-}
-
-.nav-links li {
-  display: inline;
-}
-
-.nav-links a {
-  text-decoration: none;
-  color: black;
-  font-weight: 500;
-}
-
-.profile {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.profile img {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-}
-
 /* Hero Section */
 .hero {
   position: relative;
   text-align: center;
-  padding: 125px 20px;
+  padding: 120px 20px;
   color: white;
-  overflow: hidden;
-  background: linear-gradient(135deg, #00796b,rgb(4, 125, 45),#6962f3);
-}
-
-.hero-video {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: -1;
+  background-image: url("../assets/images/background.png");  
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-color: #e8e5d9;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 .hero-title {
-  position: relative;
-  z-index: 1;
-  font-size: 50px;
+  font-size: 110px;
+  font-weight: bold;
   text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
 }
 
-.cta-button {
-  padding: 15px 30px;
-  background-color: #45AC32;
-  color: white;
-  border: none;
-  border-radius: 5px;
-  font-size: 18px;
-  cursor: pointer;
-  margin-top: 20px;
+.hero-subtitle {
+  font-size: 20px;
+  font-style: italic;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
 }
 
-.hike-cards {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  margin-top: 20px;
-}
-
-.card {
-  width: 300px;
-  height: 300px;
-  border-radius: 10px;
-  overflow: hidden;
-  position: relative;
-  transition: transform 0.3s ease;
-  background-size: cover;
-  background-position: center;
-}
-
-.card p {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  background: rgba(0, 0, 0, 0.7); /* Semi-transparent overlay */
-  color: white;
-  padding: 10px;
-  margin: 0;
+/* Statistics Section */
+.statistics {
   text-align: center;
-  transform: translateY(100%);
-  transition: transform 0.3s ease;
-}
-
-/* Content Section */
-.content {
-  display: flex;
-  justify-content: space-around;
+  background-color: #fff;
   padding: 50px;
-  background-image: url("../assets/images/bg2.png");
-}
-
-.article, .knowledge {
-  width: 45%;
-  background-color: white;
-  padding: 20px;
+  margin: 20px auto;
   border-radius: 10px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-.article-image, .knowledge-image {
-  width: 100%;
-  height: 200px;
-  background-color: #dcdcdc;
-  margin-top: 10px;
-}
-
-.tag {
-  margin-top: 10px;
-  padding: 8px 15px;
-  background-color: #00796b;
-  color: white;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-}
-
-/* Testimonials Section */
-.testimonials {
-  padding: 50px;
-  text-align: center;
-  background-color: #f9f9f9;
-}
-
-.testimonial-carousel {
+.stats-container {
   display: flex;
   justify-content: center;
-  gap: 20px;
+  align-items: center;
+  gap: 30px;
   margin-top: 20px;
 }
 
-.testimonial {
-  width: 300px;
-  padding: 20px;
-  background-color: white;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-}
-
-.testimonial img {
-  width: 100px;
-  height: 100px;
-  border-radius: 50%;
-  margin-bottom: 10px;
-}
-
-/* Trail Map Section */
-.trail-map {
-  padding: 50px;
+.stat {
   text-align: center;
+  transition: transform 0.3s ease-in-out; /* Smooth transition for hover */
+  cursor: pointer; /* Pointer cursor on hover */
 }
 
-.map-container {
-  width: 100%;
-  height: 400px;
-  margin-top: 20px;
-  border-radius: 10px;
-  overflow: hidden;
+/* Hover Effect on Stats */
+.stat:hover {
+  transform: scale(1.1);  /* Enlarging the stat on hover */
+  transition: 0.3s ease-in-out;
 }
 
-/* Newsletter Section */
-.newsletter {
-  padding: 50px;
-  text-align: center;
-  background-color: #f1f1f1;
+.stat h3 {
+  font-size: 32px;
+  font-weight: bold;
 }
 
-.newsletter input {
-  padding: 10px;
-  width: 300px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
+.stat p {
+  font-size: 16px;
+  color: #666;
 }
 
-.newsletter button {
-  padding: 10px 20px;
-  background-color: #00796b;
-  color: white;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-  margin-left: 10px;
+.divider {
+  width: 2px;
+  height: 50px;
+  background-color: #ddd;
+  transition: opacity 0.3s ease;  /* Smooth transition for opacity */
 }
 
-/* Responsive Design */
-@media (max-width: 768px) {
-  .navbar {
-    flex-direction: column;
-    align-items: center;
-    padding: 15px;
-  }
-
-  .nav-links {
-    flex-direction: column;
-    gap: 15px;
-    margin-top: 15px;
-  }
-
-  .hero-title {
-    font-size: 40px;
-  }
-
-  .cta-button {
-    padding: 12px 25px;
-    font-size: 16px;
-  }
-
-  .hike-cards {
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
-  }
-
-  .card {
-    width: 90%;
-    height: auto;
-  }
-
-  .content {
-    flex-direction: column;
-    align-items: center;
-    padding: 30px;
-  }
-
-  .article, .knowledge {
-    width: 90%;
-    margin-bottom: 20px;
-  }
-
-  .testimonial-carousel {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .testimonial {
-    width: 90%;
-  }
-
-  .newsletter input {
-    width: 100%;
-    max-width: 300px;
-  }
+/* Hover Effect on Divider */
+.divider:hover {
+  opacity: 0.7;  /* Reduces opacity on hover */
 }
 
-@media (max-width: 480px) {
-  .hero-title {
-    font-size: 32px;
-  }
-
-  .cta-button {
-    padding: 10px 20px;
-    font-size: 14px;
-  }
-
-  .card {
-    width: 100%;
-  }
-
-  .content {
-    padding: 20px;
-  }
-
-  .article, .knowledge {
-    width: 100%;
-  }
-}
-
-/* Initial state - elements hidden */
+/* Scroll Animations */
 .animate-on-scroll {
   opacity: 0;
   transform: translateY(50px);
   transition: opacity 0.8s ease-out, transform 0.8s ease-out;
 }
 
-/* When the element becomes visible */
 .animate-on-scroll.visible {
   opacity: 1;
   transform: translateY(0);
 }
 
-.cta-button {
-  transition: transform 0.3s ease, background-color 0.3s ease;
-}
+/* Responsive Design */
+@media (max-width: 768px) {
+  .stats-container {
+    flex-direction: column;
+    gap: 15px;
+  }
 
-.cta-button:hover {
-  transform: scale(1.05);
-  background-color: #368a27;
+  .divider {
+    display: none;
+  }
+
+  .hero-title {
+    font-size: 60px;
+  }
+
+  .hero-subtitle {
+    font-size: 18px;
+  }
 }
